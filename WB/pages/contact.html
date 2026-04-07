@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - One Step. Ahead.</title>
+    <link rel="stylesheet" href="../style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+    <style>
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+
+        @media (max-width: 768px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        form {
+            background: #fff;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: var(--card-shadow);
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="../index.html" class="logo">One Step. <span>Ahead.</span></a>
+            <div class="hamburger" id="hamburger">
+                &#9776;
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="private-organizations.html">Private Organizations</a></li>
+                <li><a href="fellowships.html">Fellowships</a></li>
+                <li><a href="csr-programs.html">CSR Programs</a></li>
+                <li><a href="success-stories.html">Services</a></li>
+                <li><a href="contact.html" class="active btn btn-secondary" style="padding: 0.5rem 1rem;">Contact Us</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>We'd love to hear from you. Get in touch with the team.</p>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <div class="contact-grid">
+                <div>
+                    <h2>Get in Touch</h2>
+                    <p>Have questions about opportunities? Want to partner with us? Reach out using the details below or
+                        the form.</p>
+                    <br>
+                    <div style="margin-bottom: 2rem;">
+                        <h4 style="color: var(--primary-blue); margin-bottom: 0.5rem;">Email</h4>
+                        <p>contactusonestepahead@gmail.com</p>
+                    </div>
+                </div>
+                <div>
+                    <form action="https://formspree.io/f/mjgpgejg" method="POST">
+                        <div style="margin-bottom: 1.5rem;">
+                            <label
+                                style="display:block; margin-bottom: 0.5rem; font-weight:600; color: var(--text-dark);">Name</label>
+                            <input type="text" name="name"
+                                style="width: 100%; padding: 0.8rem; border: 1px solid #ccc; border-radius: 4px;"
+                                required>
+                        </div>
+                        <div style="margin-bottom: 1.5rem;">
+                            <label
+                                style="display:block; margin-bottom: 0.5rem; font-weight:600; color: var(--text-dark);">Email</label>
+                            <input type="email" name="email"
+                                style="width: 100%; padding: 0.8rem; border: 1px solid #ccc; border-radius: 4px;"
+                                required>
+                        </div>
+                        <div style="margin-bottom: 1.5rem;">
+                            <label
+                                style="display:block; margin-bottom: 0.5rem; font-weight:600; color: var(--text-dark);">Message</label>
+                            <textarea name="message" rows="5"
+                                style="width: 100%; padding: 0.8rem; border: 1px solid #ccc; border-radius: 4px;"
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="../script.js"></script>
+</body>
+
+</html>

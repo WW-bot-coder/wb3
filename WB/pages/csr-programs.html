@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSR Programs - One Step. Ahead.</title>
+    <link rel="stylesheet" href="../style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="../index.html" class="logo">One Step. <span>Ahead.</span></a>
+            <div class="hamburger" id="hamburger">
+                &#9776;
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="private-organizations.html">Private Organizations</a></li>
+                <li><a href="fellowships.html">Fellowships</a></li>
+                <li><a href="csr-programs.html" class="active">CSR Programs</a></li>
+                <li><a href="success-stories.html">Services</a></li>
+                <li><a href="contact.html" class="btn btn-secondary" style="padding: 0.5rem 1rem;">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1>CSR Programs</h1>
+            <p>Corporate partnerships powering education initiatives.</p>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <div class="grid grid-3">
+
+                <!-- HCL -->
+                <article class="card open-modal" data-id="hcl">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=500&q=60"
+                            alt="HCL Foundation">
+                    </div>
+                    <div class="card-content">
+                        <h3>HCLTech Grant</h3>
+                        <p class="card-excerpt">Supporting NGOs creating a transformative impact in India through
+                            scalable models.</p>
+                    </div>
+                </article>
+
+                <!-- Wipro -->
+                <article class="card open-modal" data-id="wipro">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=500&q=60"
+                            alt="Wipro Foundation">
+                    </div>
+                    <div class="card-content">
+                        <h3>Wipro Foundation</h3>
+                        <p class="card-excerpt">Focusing on systemic improvement in school education and building
+                            educator capacity.</p>
+                    </div>
+                </article>
+
+                <!-- Reliance -->
+                <article class="card open-modal" data-id="reliance">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=500&q=60"
+                            alt="Reliance Foundation">
+                    </div>
+                    <div class="card-content">
+                        <h3>Reliance Foundation</h3>
+                        <p class="card-excerpt">Improving access to quality education and enhancing learning outcomes.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- ONGC -->
+                <article class="card open-modal" data-id="ongc">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=500&q=60"
+                            alt="ONGC CSR">
+                    </div>
+                    <div class="card-content">
+                        <h3>ONGC CSR</h3>
+                        <p class="card-excerpt">Committed to social responsibility in education, healthcare, and skill
+                            development.</p>
+                    </div>
+                </article>
+
+                <!-- Tech Mahindra -->
+                <article class="card open-modal" data-id="tech_mahindra">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=500&q=60"
+                            alt="Tech Mahindra Foundation">
+                    </div>
+                    <div class="card-content">
+                        <h3>Tech Mahindra Foundation (ARISE+)</h3>
+                        <p class="card-excerpt">Making education inclusive and accessible for children with
+                            disabilities.</p>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal -->
+    <div class="modal" id="info-modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div id="modal-dynamic-content"></div>
+        </div>
+    </div>
+
+    <script src="../script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post Opportunity - One Step. Ahead.</title>
+    <link rel="stylesheet" href="../style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+    <style>
+        form {
+            background: #fff;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: var(--card-shadow);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        input,
+        textarea,
+        select {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-family: inherit;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="../index.html" class="logo">One Step. <span>Ahead.</span></a>
+            <div class="hamburger" id="hamburger">
+                &#9776;
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="private-organizations.html">Private Organizations</a></li>
+                <li><a href="fellowships.html">Fellowships</a></li>
+                <li><a href="csr-programs.html">CSR Programs</a></li>
+                <li><a href="success-stories.html" class="active">Services</a></li>
+                <li><a href="contact.html" class="btn btn-secondary" style="padding: 0.5rem 1rem;">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1>Submit Details</h1>
+            <p>Post an opportunity or share your success story.</p>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <form action="https://formspree.io/f/mjgpgejg" method="POST">
+                <div class="form-group">
+                    <label for="submission-type">Submission Type</label>
+                    <select id="submission-type" name="submission-type">
+                        <option value="story">Success Story</option>
+                        <option value="opportunity">Opportunity (Grant/Fellowship/CSR)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="org-name">Organization Name</label>
+                    <input type="text" id="org-name" name="organization" placeholder="Enter your organization name" required>
+                </div>
+                <div class="form-group">
+                    <label for="title">Title</label>
+                    <input type="text" id="title" name="title" placeholder="Title of Story or Opportunity" required>
+                </div>
+                <div class="form-group">
+                    <label for="description">Content</label>
+                    <textarea id="description" name="description" rows="8" placeholder="Enter full details here..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Submit for Review</button>
+            </form>
+        </div>
+    </section>
+
+    <script src="../script.js"></script>
+</body>
+
+</html>
